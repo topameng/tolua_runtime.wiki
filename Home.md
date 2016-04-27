@@ -34,7 +34,7 @@ msys mingw-w64-cross-gcc 4.9.2-3   <br>
 同样  <br>
 pacman -Sl | grep make 可找到对应mingw-make 安装包  <br>
  
-2. 安装  <br>
+安装  <br>
 pacman -S mingw-w64-i686-gcc   <br>
 pacman -S mingw-w64-x86_64-gcc    <br>
 pacman -S mingw-w64-i686-make    <br>
