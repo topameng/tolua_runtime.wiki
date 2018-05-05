@@ -40,3 +40,5 @@ pacman -S mingw-w64-x86_64-gcc    <br>
 pacman -S mingw-w64-i686-make    <br>
 pacman -S mingw-w64-x86_64-make  <br>
 pacman -S make   <br>
+
+注意:msys2 32位和64位是分开的两个环境，32位比如安卓用mingw32_shell.bat编辑。64位用mingw64_shell.bat编译
